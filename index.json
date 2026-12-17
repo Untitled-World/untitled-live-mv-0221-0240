@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-live-mv-0221-0240",
+  "kind": "live",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-17T04:54:35.800395+00:00",
+  "bundleCount": 15,
+  "fileCount": 30,
+  "totalBytes": 303528895,
+  "files": [
+    {
+      "path": "live/2dmode/original_mv/0221/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/original_mv/0221",
+      "sha256": "1a25d9c7a361a0fbf301b5298ac6d5bd8dc54711bba4c315e676c48e7e191a96",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/original_mv/0221/0221.mp4",
+      "bundleName": "live/2dmode/original_mv/0221",
+      "sha256": "d368a08bce2100a30e9e4f5576de12f3226858d136b4bc8b6d140ccb29521174",
+      "size": 13108250,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/original_mv/0228/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/original_mv/0228",
+      "sha256": "fb36b4864d949464efe31d3b02688bf7055f6008508ee8c709757559926b4cf6",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/original_mv/0228/0228.mp4",
+      "bundleName": "live/2dmode/original_mv/0228",
+      "sha256": "b88767a0ad28e60c3657166b38584c8f82040a23f0f2fd5114cf7b0bcf5d9047",
+      "size": 6552731,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/original_mv/0229/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/original_mv/0229",
+      "sha256": "7470f7777f2ee877b4e2644e0a9a656c52354f93f5174f22f79a708808891689",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/original_mv/0229/0229.mp4",
+      "bundleName": "live/2dmode/original_mv/0229",
+      "sha256": "b34a7088fedaa5b419a42d396222f956fe869ee99044ee041e2b0a0502d35da2",
+      "size": 10102094,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/original_mv/0238/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/original_mv/0238",
+      "sha256": "329b16b80e84d820fef68822fd49a8b016818d4382727fcf6ccc314f7d46ccfb",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/original_mv/0238/0238.mp4",
+      "bundleName": "live/2dmode/original_mv/0238",
+      "sha256": "5aa7778e99a98ff75376bdda87159266e2bea65a4e5bddf870a49d8dfec2c528",
+      "size": 10666197,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0224/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0224",
+      "sha256": "9a37d552fb364eb6ba8f3be6c555777e1c2b430e1e595fd5798ab56e9c1a8591",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0224/0244.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0224",
+      "sha256": "4a8ff1a09eecfbbbb4f1034efd3ff1c754c622458bb3c97ac843809fc2c67b89",
+      "size": 21986490,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0230/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0230",
+      "sha256": "143dce7a7d8bd6abfc4795fb2b761eca0fd3f29e8ba91e02576861226d5fb948",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0230/0230.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0230",
+      "sha256": "0dbd265a6b2dea4348190d04debf1406b78842d9c88cf605ca2aa21b3c51157a",
+      "size": 29590959,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0231/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0231",
+      "sha256": "73efa7ed0718f8de9f1634fae7cac9549e1f3e9dad3bd7ab6cd9b352d6b15ff7",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0231/0231.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0231",
+      "sha256": "60bf9ee01644f98320a885cd638eef374fa5fc628938daa42d9b4bab761adee2",
+      "size": 8466645,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0232/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0232",
+      "sha256": "36034a54add7b38b303f37b119b081616a8c0b21be9b2f5552b0e65dae85a6f4",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0232/0232.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0232",
+      "sha256": "73e38a14d856f784180fe06adcf48ebbb9a5fd5cd703b7efb385c7e70a1b2ab8",
+      "size": 27120036,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0233/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0233",
+      "sha256": "d9df9b3d8c48b28af48023969b39966d5cd1b924950258491ec0e54d64f6846b",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0233/0233.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0233",
+      "sha256": "6bdfb6a7def77b952a3967a70d5dddc85991a572b544abb551063b6ff475564f",
+      "size": 39358399,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0234/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0234",
+      "sha256": "35be25f9ef159645e4e5129b7b846a6516f26f6ca7d58db59882494b1e349d92",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0234/0234.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0234",
+      "sha256": "cee47b35de1de448140a3a48d420387c6dae71b2e143f83f6894529afa852acf",
+      "size": 31914915,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0235/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0235",
+      "sha256": "ebb80ccdccf14ef37ce41741743798925382a6f2f325e25b22694c0dc54e76da",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0235/0235.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0235",
+      "sha256": "3254d30c8285ff64f075ba9741f84312ca69efd4d2be8622c37ef297b96e0f0d",
+      "size": 15676688,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0236/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0236",
+      "sha256": "fcd68b786c5b81ea55bc551b7cfea26886240072241316aaa4c8bbde61a4cb3d",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0236/0236.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0236",
+      "sha256": "6d00e5180abf42841bac42967087c72ab0240938c7a2ed329f22cad4de47d92f",
+      "size": 28088849,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0239/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0239",
+      "sha256": "7be65fb13e2a04db0ba5e787c95f9eb8ebdbc19043a0f920301460fa8b852172",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0239/0239.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0239",
+      "sha256": "7be5a449ca077efd6c96e8acfbf75c8d2e7f55cb7f5a7b79b8aeb565a237b661",
+      "size": 20552785,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0240/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/0240",
+      "sha256": "3b0b8837fa3285cd4f0ea1f770b80289b71e32d2488b1b843b1f2b689f25b79e",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/0240/0240.mp4",
+      "bundleName": "live/2dmode/sekai_mv/0240",
+      "sha256": "7c6abb04b89932b951c8e2c5d862a6b0915e11bcd3c23c3b3baad515c7b0526b",
+      "size": 18838407,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/8015/MovieBundleBuildData.json",
+      "bundleName": "live/2dmode/sekai_mv/8015",
+      "sha256": "8570ff116e3b6c0d54ce201cadf95fdb43dc9780709a8a821702c616089e762a",
+      "size": 317,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "live/2dmode/sekai_mv/8015/8015.mp4",
+      "bundleName": "live/2dmode/sekai_mv/8015",
+      "sha256": "a12d160ae004b4232bf873f747ea308f9ee7a6cbe08269a7fc88afa7a4589d71",
+      "size": 21500695,
+      "width": null,
+      "height": null
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/live/2dmode/original_mv/0221",
+      "bundleName": "live/2dmode/original_mv/0221",
+      "sha256": "3f92c4c20bc6f4c7c712c2186e3935bd23b299e573d58fafa66ba9744d08657d",
+      "size": 19422883
+    },
+    {
+      "path": "bundles/live/2dmode/original_mv/0228",
+      "bundleName": "live/2dmode/original_mv/0228",
+      "sha256": "6db3798c2ee8cacc54f04d6e5f6c09ba27f599e30ef3b02acdf401b4d6266a3b",
+      "size": 14672284
+    },
+    {
+      "path": "bundles/live/2dmode/original_mv/0229",
+      "bundleName": "live/2dmode/original_mv/0229",
+      "sha256": "163f585395a6087e1bf55606ce1972c6b9d2794e14fae4bcf46004200f657d04",
+      "size": 20132739
+    },
+    {
+      "path": "bundles/live/2dmode/original_mv/0238",
+      "bundleName": "live/2dmode/original_mv/0238",
+      "sha256": "94692f2dd97595c2db870107c401ff674d85b60729df787ff8b135770f0cb890",
+      "size": 15609003
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0224",
+      "bundleName": "live/2dmode/sekai_mv/0224",
+      "sha256": "bd21bb39819e5da93eb8095f7c274aea0011b87eead2625efcfb48d7b2744ce6",
+      "size": 25080034
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0230",
+      "bundleName": "live/2dmode/sekai_mv/0230",
+      "sha256": "3ab8c43be97dca7b8f1a092d927b964345dfdaaef2f117353b37bc7489474efa",
+      "size": 38278177
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0231",
+      "bundleName": "live/2dmode/sekai_mv/0231",
+      "sha256": "91ef4000388190148be54e3f3d2d8964c654ae4ee3a4f6b5fea03ade50c60a29",
+      "size": 20579418
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0232",
+      "bundleName": "live/2dmode/sekai_mv/0232",
+      "sha256": "4ecd2443a7018c393d08d37b6b43994d84e02024cfd27ffe7794a2d4bcaaab1b",
+      "size": 31129236
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0233",
+      "bundleName": "live/2dmode/sekai_mv/0233",
+      "sha256": "8ebe1aa9c3a50ec8967c1193500d7a5153f7d68fc9d11799621781da97f94bc1",
+      "size": 41939047
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0234",
+      "bundleName": "live/2dmode/sekai_mv/0234",
+      "sha256": "0aa2cb78a8c0796ac55d5b5e0fc70b9e5a5d8b7028cd997de1a9ab2da4f9ce0e",
+      "size": 35380135
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0235",
+      "bundleName": "live/2dmode/sekai_mv/0235",
+      "sha256": "5c0e16086e259dc7a3ea8d9b1744b23efc5b088829e0c0dc69d5ab3d05f0dbd6",
+      "size": 23254148
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0236",
+      "bundleName": "live/2dmode/sekai_mv/0236",
+      "sha256": "26140c5aaa227b86e03e68f81a163f5fcd5fcd0e850dc05cd64be048dd0b4b1d",
+      "size": 26913798
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0239",
+      "bundleName": "live/2dmode/sekai_mv/0239",
+      "sha256": "98927a7402d4d9d09a264632fbb1432f64bba16b6769b1e866635b8feedb9a03",
+      "size": 25804058
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/0240",
+      "bundleName": "live/2dmode/sekai_mv/0240",
+      "sha256": "a4ccfff7deaebb141cddefa9dc3c2ed40009cae3cd1d86289b8a25e89787d967",
+      "size": 21081409
+    },
+    {
+      "path": "bundles/live/2dmode/sekai_mv/8015",
+      "bundleName": "live/2dmode/sekai_mv/8015",
+      "sha256": "56e083b9025712d19e9d2b9351f4fbb4fcbe047713d81ca381977cb6e9de18ad",
+      "size": 22143530
+    }
+  ],
+  "bundleBytes": 381419899
+}
